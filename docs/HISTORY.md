@@ -581,7 +581,7 @@ Modified:
 No target source, asset, font or configuration file was deleted in this
 follow-up. Before modifications, recoverable copies were archived outside build
 directories at
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-pre-hardening-20260826.tar.gz`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-pre-hardening-20260826.tar.gz`
 (SHA-256 `3c025cb77dc50ca50f42374c595271539384a7a0f759e3720c3f7d07af839c38`).
 
 #### 2026-08-27 widget-hardening phase
@@ -591,7 +591,7 @@ optional-page and documentation file list is maintained in
 `WIDGET_HARDENING_REPORT.md` to avoid duplicating a long manifest in two places.
 No source, asset, font or configuration file was removed. The pre-phase backup
 is
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-pre-widget-hardening-20260827.tar.gz`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-pre-widget-hardening-20260827.tar.gz`
 (SHA-256
 `aac1b37d2796db43dec6f784d5ffe9fdd71233fec5108d97998e77d04deef07c`).
 No Git command was executed and no reference project was modified.
@@ -606,7 +606,7 @@ source paths and the replacement rationale are in
 `WIDGET_HARDENING_REPORT.md`.
 
 The targeted pre-change backup is
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-widget-consolidation-20260827.tar.gz`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-widget-consolidation-20260827.tar.gz`
 (SHA-256
 `9bb4fdb6c469b9e679567d478845c80d6ff671b9adc5a83eaa5c31e5dede20b6`).
 No source, asset, font or configuration capability was deleted.
@@ -681,12 +681,12 @@ data/caching to hide defects.
 
 No Git command was executed. Commands were run from the target root unless a
 different working directory is shown. The explicit Flutter SDK was
-`/Users/abdelrahamndandash/Documents/SDK/flutter 2`.
+`~/Documents/SDK/flutter 2`.
 
 #### Read-only discovery
 
 ```bash
-find /Users/abdelrahamndandash/StudioProjects ... -name pubspec.yaml
+find ~/StudioProjects ... -name pubspec.yaml
 rg --files lib test docs packages .claude .cursor md
 rg -n <component/import/config patterns> <target and read-only reference roots>
 sed -n <requested ranges> <inspected source/docs/instruction files>
@@ -1341,7 +1341,7 @@ presented as a current device run, and reference projects remain untouched.
 ### Cross-project recurrence inventory
 
 Read-only scan date: 2026-08-26. Scope: Flutter source trees directly under
-`/Users/abdelrahamndandash/StudioProjects`; build outputs, caches, Pods,
+`~/StudioProjects`; build outputs, caches, Pods,
 `.dart_tool`, SDKs, archives and backups were excluded. Only generic technical
 patterns, basenames and file hashes were compared. No secret values, endpoints,
 business models, product events, brand assets or workflows were copied.
@@ -1516,7 +1516,7 @@ architecture regression test rejects noncanonical navigation import segments,
 and the complete bootstrap/unknown-route smoke now passes on Android and iOS.
 The pre-fix bootstrap file is recoverable at:
 
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/navigation-case-fix-20260827-152023`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/navigation-case-fix-20260827-152023`
 
 #### Toolchain and dependency result
 
@@ -1733,7 +1733,7 @@ Recoverable external backups were created for dependency/lockfiles, DI,
 localization generation, integration harness setup, raw-message safety, agent
 instructions, tooling consistency and the navigation case fix under:
 
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/`
 
 No source/widget/asset was deleted in this phase. Generated `build/` and
 `.dart_tool/` were cleaned once to recover disk space and then completely
@@ -2125,7 +2125,7 @@ scripts/flutter_quality_gate.sh release
 flutter build apk --debug --flavor development -t lib/main_development.dart --target-platform android-arm64
 cd android && ./gradlew :app:compileDevelopmentDebugKotlin --no-daemon
 flutter devices --machine
-python3 /Users/abdelrahamndandash/.codex/skills/flutter-device-guard/scripts/device_lease.py --device auto -- <stateful device command>
+python3 ~/.codex/skills/flutter-device-guard/scripts/device_lease.py --device auto -- <stateful device command>
 dart format --output=none --set-exit-if-changed ...
 git diff --check
 ```
@@ -2327,10 +2327,10 @@ reason to infer missing behavior.
 
 | QA scope | Read-only local root | Match evidence |
 |---|---|---|
-| Heraj user | `/Users/abdelrahamndandash/StudioProjects/herajnokba` | The repository declares a user entry point/flavor and a provider entry point/flavor in one shared codebase. |
-| Heraj representative | `/Users/abdelrahamndandash/StudioProjects/herajnokba` | The provider flavor and provider-specific delivery/profile flows correspond to the representative sheet. |
-| Anaam user | `/Users/abdelrahamndandash/StudioProjects/anaammakkah` | The single app bootstrap contains the individual account path documented by the project. |
-| Anaam kitchen | `/Users/abdelrahamndandash/StudioProjects/anaammakkah` | The same app contains an explicit butcher/butchery account type and role-specific registration, profile and slaughter-request flows. |
+| Heraj user | `~/StudioProjects/herajnokba` | The repository declares a user entry point/flavor and a provider entry point/flavor in one shared codebase. |
+| Heraj representative | `~/StudioProjects/herajnokba` | The provider flavor and provider-specific delivery/profile flows correspond to the representative sheet. |
+| Anaam user | `~/StudioProjects/anaammakkah` | The single app bootstrap contains the individual account path documented by the project. |
+| Anaam kitchen | `~/StudioProjects/anaammakkah` | The same app contains an explicit butcher/butchery account type and role-specific registration, profile and slaughter-request flows. |
 
 Both reference roots were source-inspected only. No Flutter, generator, build,
 format, dependency or cleanup command was run in either root, and neither was
@@ -3062,7 +3062,7 @@ evidence, not fresh evidence for these edits.
 #### Commands used for final verification
 
 Commands were run from the project root with
-`/Users/abdelrahamndandash/Documents/SDK/flutter` as the selected SDK:
+`~/Documents/SDK/flutter` as the selected SDK:
 
 ```text
 flutter pub get --offline
@@ -3365,12 +3365,12 @@ Consistency-phase target changes:
   intent explicit for deliberately retained deprecated adapters.
 
 Recoverable pre-change documentation backup:
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-quality-gate-consistency-20260827.tar.gz`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-quality-gate-consistency-20260827.tar.gz`
 (SHA-256
 `6997304d99bdcd9a69db00d5e6b382332ce48ed6023cb7fbde06018a17087f12`).
 The five files checked for SDK-specific formatting also have a targeted backup
 at
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-final-format-drift-20260827.tar.gz`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-final-format-drift-20260827.tar.gz`
 (SHA-256
 `561dd4f748a6d9310ef35da96bfe3b8621e2e7edb97c2a3c595d102148437bd1`).
 
@@ -3459,7 +3459,7 @@ Guidance/report files changed or added:
 
 No source, configuration, asset or font was removed. The recoverable pre-phase
 backup is
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-pre-widget-hardening-20260827.tar.gz`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-pre-widget-hardening-20260827.tar.gz`
 (76 MiB, SHA-256
 `aac1b37d2796db43dec6f784d5ffe9fdd71233fec5108d97998e77d04deef07c`).
 No Git command was executed and no reference project was modified.
@@ -3522,7 +3522,7 @@ Additional source files changed in this continuation:
 - `docs/WIDGET_LEGACY_MATRIX.md`
 
 The targeted pre-continuation backup is
-`/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-widget-consolidation-20260827.tar.gz`
+`~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter-base-widget-consolidation-20260827.tar.gz`
 (42,605 bytes; SHA-256
 `9bb4fdb6c469b9e679567d478845c80d6ff671b9adc5a83eaa5c31e5dede20b6`).
 No reusable file was removed: `image_view.dart` was replaced in place by its
@@ -3562,10 +3562,10 @@ overall production classification remains **Conditionally production-ready**.
 
 | Item | Value |
 | --- | --- |
-| Old path | `/Users/abdelrahamndandash/StudioProjects/flutter_clean_arch_base-main` |
-| Final path | `/Users/abdelrahamndandash/StudioProjects/flutter_base` |
+| Old path | `~/StudioProjects/flutter_clean_arch_base-main` |
+| Final path | `~/StudioProjects/flutter_base` |
 | Operation | Verified source/destination, archived source, then one authorized directory `mv`; no copied second project |
-| Backup | `/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter_clean_arch_base-main-pre-identity-20260827-162517.tar.gz` |
+| Backup | `~/Documents/Codex/2026-08-26/new-chat-2/work/backups/flutter_clean_arch_base-main-pre-identity-20260827-162517.tar.gz` |
 | Backup bytes | 1.7 MiB compressed |
 | Backup SHA-256 | `24740f6a2005d32b2d7f9122c8e7033a9b656d539b82f6994c51995594945f42` |
 | Verification | `tar -tzf` succeeded before the rename |
@@ -3940,17 +3940,17 @@ no live Maps/Firebase service success is claimed.
 Exact reproducible paths removed during recovery (some were recreated and
 removed more than once between failed attempts) were:
 
-- `/Users/abdelrahamndandash/StudioProjects/flutter_base/build` (only incomplete
+- `~/StudioProjects/flutter_base/build` (only incomplete
   attempts; the final checksum-backed `build` evidence was restored and kept);
-- `/Users/abdelrahamndandash/StudioProjects/flutter_base/.dart_tool/flutter_build`;
-- `/Users/abdelrahamndandash/StudioProjects/flutter_base/.dart_tool/hooks_runner`;
+- `~/StudioProjects/flutter_base/.dart_tool/flutter_build`;
+- `~/StudioProjects/flutter_base/.dart_tool/hooks_runner`;
 - `packages/app_maps/example/build` and its generated `android/.gradle/9.3.1`;
 - `packages/app_remote_config/example/build`;
 - `packages/app_webview/example/build`;
-- `/Users/abdelrahamndandash/Library/Developer/Xcode/DerivedData/Runner-ecgbggnutcwtlqarkbhbavlusgtp`;
-- `/Users/abdelrahamndandash/.gradle/caches/9.3.1` after local cleanup was
+- `~/Library/Developer/Xcode/DerivedData/Runner-ecgbggnutcwtlqarkbhbavlusgtp`;
+- `~/.gradle/caches/9.3.1` after local cleanup was
   measured and proved insufficient; this version cache is reproducible;
-- `/Users/abdelrahamndandash/Documents/Codex/2026-08-26/new-chat-2/work/first_failed_release_evidence-20260827`;
+- `~/Documents/Codex/2026-08-26/new-chat-2/work/first_failed_release_evidence-20260827`;
 - incomplete `flutter-base-release-stage.9tLNuy`, `.Mb8YTP`, `.GI9e66` and
   `.CoWnOO` directories under the task-specific macOS temporary directory.
 
