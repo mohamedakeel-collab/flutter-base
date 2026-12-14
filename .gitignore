@@ -1,0 +1,155 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.fuse_hidden*
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/build/
+**/coverage/
+
+# Per-environment values and Firebase application configuration.
+/config/*.json
+!/config/example.json
+/android/app/**/google-services.json
+/ios/Runner/Firebase/**/GoogleService-Info.plist
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ---------------------------------------------------------------------------
+# Secrets and signing material: never commit these.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+key.properties
+**/key.properties
+**/keystore.properties
+*.p12
+*.pfx
+*.p8
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+**/service-account*.json
+**/*service_account*.json
+**/credentials*.json
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase-adminsdk*.json
+.firebaserc
+firebase-debug.log
+firebase-debug.*.log
+**/Secrets.xcconfig
+**/Local.xcconfig
+
+# Local machine paths and generated native plumbing.
+local.properties
+**/local.properties
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.fvm/
+**/.gradle/
+**/gradle-app.setting
+**/captures/
+**/.cxx/
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+**/ephemeral/
+**/Pods/
+**/.symlinks/
+**/xcuserdata/
+*.xcuserstate
+**/DerivedData/
+**/.generated/
+macos/Flutter/ephemeral/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# Build outputs and reports produced by tooling.
+*.apk
+*.aab
+*.ipa
+*.app
+*.dSYM/
+*.dSYM.zip
+*.xcarchive
+*.so
+*.dll
+*.exe
+*.tmp
+*.bak
+*.orig
+*.rej
+lcov.info
+*.lcov
+**/test/.test_coverage.dart
+**/failures/
+**/test_driver/screenshots/
+build_runner_*.log
+.last_build_id
+
+# Editors, OS and assistants' local state.
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+*.sublime-*
+.project
+.classpath
+.settings/
+*~
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.Trash-*
+.claude/settings.local.json
+.claude/worktrees/
+.claude/scheduled_tasks.lock
+.cursor/mcp.json
+.codex/config.toml
+.aider*
+node_modules/
+__pycache__/
